@@ -1,4 +1,4 @@
-Technology Stack: NextJs + Nodejs/Python + Tailwindcss + Supabase
+Technology Stack: NextJs + Nodejs/Python + Tailwindcss + Supabase + Gpt4o API
 ## Future Overall Functionality Planning:
 - Association Homepage (New Official Website)
 - Association Backend Management System (Admin Login, User Management, etc.)
